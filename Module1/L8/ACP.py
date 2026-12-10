@@ -47,5 +47,5 @@ else:
 
 print("\n=== SUMMARY ===")                                   # (given)
 print("Cost per person this week:", cost_per_person)         # (given)
-print("Weekly average           :", weekly_average)          # (given)
+print("Weekly average           :", weekly_average)        # (given)
 print("Verdict                  :", verdict)                 # (given)
